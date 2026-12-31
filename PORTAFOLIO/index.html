@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samantha Pérez | Portafolio</title>
+  <meta name="claude:search" content="Portafolio profesional de una estudiante de Ingeniería Industrial en Managua, con formación, experiencia, logros, proyectos, voluntariado, arte, habilidades y contacto. Diseño en azul oscuro y blanco con línea de tiempo, tarjetas y animaciones al desplazarse. Similar a un currículum o CV en línea.">
+  <meta name="description" content="Portafolio de Samantha Paola Pérez Estrada, estudiante de Ingeniería Industrial en la Universidad Americana (UAM), Managua, Nicaragua.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__logo">SP<span>.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#logros">Logros</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#voluntariado">Voluntariado</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto" class="btn btn--small">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== INICIO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__hello">Hola, soy</p>
+          <h1 class="hero__name">Samantha Paola<br>Pérez Estrada</h1>
+          <!-- ✏️ EDITA: frases que rotan con efecto de escritura (separadas por | ) -->
+          <h2 class="hero__role">
+            <span id="typed" data-words="Estudiante de Ingeniería Industrial|2.º lugar, Rally Latinoamericano de Innovación|Representante de ALEIIAF Nicaragua|Aspire Leader 2026|Líder y trabajo en equipo|Artista y creativa"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero__tagline">
+            Estudiante proactiva que aplica sus habilidades y su curiosidad para tener éxito en cada nuevo reto.
+            Disfruto asumir roles de liderazgo y apoyar a un equipo para alcanzar una meta común.
+          </p>
+          <div class="hero__cta">
+            <a href="#proyectos" class="btn btn--light">Ver proyectos</a>
+            <a href="cv.pdf" class="btn btn--outline" download>Descargar CV</a>
+          </div>
+          <p class="hero__loc">Managua, Nicaragua</p>
+        </div>
+        <div class="hero__photo reveal">
+          <!-- ✏️ EDITA: copia tu foto como foto.jpg y reemplaza el div por:
+               <img src="foto.jpg" alt="Samantha Paola Pérez Estrada"> -->
+          <img src="img/foto.jpg" alt="Samantha Paola Pérez Estrada">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE MÍ ===================== -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <h2 class="section__title reveal">Sobre mí</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              Soy estudiante de <strong>segundo año de Ingeniería Industrial</strong> en la
+              <strong>Universidad Americana (UAM)</strong>, con un promedio del 94%. Desde primer grado he mantenido
+              la disciplina, la pasión y la concentración que me han llevado a la excelencia académica.
+            </p>
+            <p>
+              Actualmente soy <strong>representante de ALEIIAF en Nicaragua</strong>, donde organizo conferencias y
+              webinars para promover la cultura de la ingeniería industrial en el país, y formo parte del
+              <strong>Club de Astronomía</strong> como secretaria y encargada de publicar investigaciones científicas.
+              Completé el <strong>Aspire Leaders Program 2026</strong>, diseñado por profesores de Harvard Business School.
+              Fuera de las aulas me apasionan el arte, especialmente la pintura al óleo, el voleibol y el servicio a mi comunidad.
+            </p>
+          </div>
+          <ul class="stats">
+            <li><span class="stats__num" data-count="94" data-suffix="%">0</span><span>Promedio académico en la UAM</span></li>
+            <li><span class="stats__num" data-count="1500" data-suffix=" lb">0</span><span>De papel reciclado donado a Los Pipitos</span></li>
+            <li><span class="stats__num" data-count="10" data-suffix=" años">0</span><span>De excelencia académica en La Salle</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRAYECTORIA ===================== -->
+    <section class="section section--alt" id="trayectoria">
+      <div class="container">
+        <h2 class="section__title reveal">Trayectoria</h2>
+        <div class="two-col">
+          <div>
+            <h3 class="col__title reveal">Experiencia</h3>
+            <ol class="timeline">
+              <li class="reveal">
+                <span class="timeline__date">2026 — Actualidad</span>
+                <h4>Representante de Nicaragua · ALEIIAF Matriz</h4>
+                <p>Organizo y lidero conferencias y webinars para promover la cultura de la ingeniería industrial
+                  en Nicaragua, con expertos internacionales y un equipo de profesionales con años de experiencia.</p>
+                <ul class="achievements">
+                  <li>Organicé y lideré un <strong>ASLEIN</strong> en mi universidad sobre 3 ejes de la ingeniería industrial, con más de <strong>40 participantes</strong>.</li>
+                  <li><strong>Dupliqué la meta</strong> de participantes de la delegación de Nicaragua en el CLEIN: <strong>12 participantes</strong>, con participación activa en los eventos.</li>
+                </ul>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">Club de Astronomía</span>
+                <h4>Secretaria y encargada de publicación de investigaciones científicas</h4>
+                <p>Gestiono la publicación de las investigaciones del club y la secretaría. He impartido talleres
+                  de astronomía dirigidos a niños.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">Mayo 2026</span>
+                <h4>Ponente · Seminario de Resultados de Investigación UAM</h4>
+                <p>Presenté el proyecto Aceivida (jabón sólido a partir de aceites usados de cocina) en el seminario
+                  FIA-DIEX 2026 de la Facultad de Ingeniería y Arquitectura.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">Oct 2025</span>
+                <h4>Ponente · Congreso CLEIN</h4>
+                <p>Representé a la UAM en Cuenca, Ecuador, presentando el e-póster de Aceivida en el XXXIII Congreso Latinoamericano de Estudiantes de Ingeniería Industrial.</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="col__title reveal">Formación</h3>
+            <ol class="timeline">
+              <li class="reveal">
+                <span class="timeline__date">2025 — Actualidad</span>
+                <h4>Ingeniería Industrial · Universidad Americana (UAM)</h4>
+                <p>Segundo año · Promedio 94%</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">Julio 2026</span>
+                <h4>Aspire Leaders Program · Aspire Institute</h4>
+                <p>Programa de liderazgo de 9 semanas (40 horas) diseñado por profesores de Harvard Business School.
+                  Una de las 10,588 finalistas entre 50,284 estudiantes admitidos en la Cohorte 2.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">2021 — 2023</span>
+                <h4>Intensive Junior English Program · Keiser International Language Institute</h4>
+                <p>Mejor estudiante de mi generación; premio a la excelencia en cada nivel y discurso de clausura.</p>
+              </li>
+              <li class="reveal">
+                <span class="timeline__date">2015 — 2024</span>
+                <h4>Bachillerato en Ciencias y Letras · Instituto Pedagógico La Salle</h4>
+                <p>Promedio 94% · Excelencia académica todos los años</p>
+              </li>
+            </ol>
+            <h3 class="col__title reveal certs__title">Talleres y certificaciones</h3>
+            <ul class="certs reveal">
+              <li><strong>Finanzas para Soluciones Innovadoras</strong><span>Universidad Americana (UAM) · Nov 2026</span></li>
+              <li><strong>Uso de agentes de IA para innovar</strong><span>Universidad Americana (UAM) · Nov 2026</span></li>
+              <li><strong>Insignia Representante UAM · Participación activa</strong><span>Rally Latinoamericano de Innovación 2026 · Acreditta</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOGROS ===================== -->
+    <section class="section" id="logros">
+      <div class="container">
+        <h2 class="section__title reveal">Logros y reconocimientos</h2>
+        <div class="awards">
+          <article class="award award--feature reveal">
+            <span class="award__date">Octubre 2026</span>
+            <h3>2.º lugar, Rally Latinoamericano de Innovación 2026</h3>
+            <p>Equipo OUTSTRIP, sede UAM-DIEM. Categoría Área Innovación, desafío 09: optimización y priorización de recursos y esfuerzos en la post-emergencia. 28 horas de trabajo intensivo.</p>
+          </article>
+          <article class="award award--feature reveal">
+            <span class="award__date">Octubre 2025</span>
+            <h3>1.er lugar, competencia de e-pósters · CLEIN 2025</h3>
+            <p>Con el proyecto Aceivida en Cuenca, Ecuador. Apareció en una revista dominicana y en la revista de la UAM.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">Julio 2026</span>
+            <h3>Participación destacada · Aspire Leaders Program</h3>
+            <p>Finalista entre más de 50,000 estudiantes admitidos de todo el mundo, con certificado y carta de reconocimiento del Aspire Institute.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">Hackathon</span>
+            <h3>Participación destacada · NASA Space Apps Challenge</h3>
+            <p>Hackathon internacional de la NASA en el que equipos proponen soluciones a desafíos reales con datos espaciales.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">2021 — 2023</span>
+            <h3>Mejor estudiante de la generación · Keiser</h3>
+            <p>Premio a la excelencia en cada nivel del programa intensivo de inglés y discurso en la ceremonia de clausura.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">2023</span>
+            <h3>Segundo lugar, show de talentos benéfico · Rescatando Huellas</h3>
+            <p>Evento a favor de una organización que rescata y alimenta animales sin hogar. Recaudamos casi $300.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">2022 — 2023</span>
+            <h3>Bicampeona, Copa de Voleibol · La Salle</h3>
+            <p>Rol de liderazgo en el equipo: subí la moral en momentos difíciles y fomenté la colaboración en dos copas consecutivas.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">2015 — 2024</span>
+            <h3>Excelencia académica · La Salle</h3>
+            <p>Resultados excelentes de primer grado a bachillerato gracias a la disciplina, la pasión y la concentración.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROYECTOS ===================== -->
+    <section class="section section--alt" id="proyectos">
+      <div class="container">
+        <h2 class="section__title reveal">Proyectos destacados</h2>
+        <!-- ✏️ EDITA: para poner una foto, dentro de <div class="project__img"> escribe <img src="proyecto1.jpg" alt=""> -->
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__img"><img src="img/aceivida-poster.jpg" alt="Samantha junto al e-póster de Aceivida en CLEIN 2025" loading="lazy"></div>
+            <div class="project__body">
+              <span class="project__date">2025 — 2026</span>
+              <h3>ACEIVIDA: nueva vida al aceite de cocina usado</h3>
+              <p>A través de la saponificación, transformamos aceite de cocina usado en jabón sólido biodegradable para evitar la contaminación del agua.
+                Primer lugar de e-pósters en CLEIN 2025 (Cuenca, Ecuador) y presentado en el Seminario de Resultados de Investigación 2026 de la UAM.</p>
+              <ul class="tags tags--small"><li>Sostenibilidad</li><li>Investigación</li><li>Química aplicada</li></ul>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__img"><img src="img/rally-equipo.jpg" alt="Equipo del Rally Latinoamericano de Innovación en la UAM" loading="lazy"></div>
+            <div class="project__body">
+              <span class="project__date">Octubre 2026</span>
+              <h3>OUTSTRIP · Rally de Innovación</h3>
+              <p>Propuesta para optimizar y priorizar recursos y esfuerzos después de una emergencia, desarrollada en 28 horas. Segundo lugar latinoamericano en el Área Innovación.</p>
+              <ul class="tags tags--small"><li>Innovación</li><li>Gestión de emergencias</li><li>Trabajo en equipo</li></ul>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__img"><span>NASA Space Apps</span></div>
+            <div class="project__body">
+              <span class="project__date">Hackathon</span>
+              <h3>NASA Space Apps Challenge</h3>
+              <p>Participación destacada en el hackathon internacional de la NASA, trabajando en equipo para resolver un desafío con datos abiertos espaciales.</p>
+              <ul class="tags tags--small"><li>Hackathon</li><li>Ciencia espacial</li></ul>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__img"><span>Burbujas comestibles</span></div>
+            <div class="project__body">
+              <span class="project__date">Agosto 2024</span>
+              <h3>Burbujas líquidas comestibles</h3>
+              <p>Expo Científica STEAM, La Salle. Exploramos opciones de manejo de alimentos sin conservantes y obtuvimos una participación destacada.</p>
+              <ul class="tags tags--small"><li>Ciencia de alimentos</li><li>STEAM</li></ul>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__img"><span>Bobina de Tesla</span></div>
+            <div class="project__body">
+              <span class="project__date">Noviembre 2023</span>
+              <h3>Bobina de Tesla</h3>
+              <p>Expo Científica STEAM, La Salle. Representé a mi grado con un proyecto que exploraba opciones de energía limpia.</p>
+              <ul class="tags tags--small"><li>Energía limpia</li><li>Física</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="col__title reveal art__title">Arte</h3>
+        <div class="art reveal">
+          <div class="art__item">
+            <span class="project__date">Agosto 2022</span>
+            <h4>Exposición «Ferias Agostinas de Managua»</h4>
+            <p>Obra en grafito que simboliza el cuerpo humano y su perfección. Galería del Centro Cultural Nicaragüense Norteamericano.</p>
+          </div>
+          <div class="art__item">
+            <span class="project__date">Junio 2022</span>
+            <h4>Exposición «Pigments of Vigor»</h4>
+            <p>Pintura sobre la belleza de los paisajes vírgenes. Galería del Centro Cultural Nicaragüense Norteamericano.</p>
+          </div>
+          <div class="art__item">
+            <span class="project__date">2019 — 2023</span>
+            <h4>Curso intensivo de arte · Isabella Guillén Art School</h4>
+            <p>Tres años de pintura y dibujo con distintas técnicas. Mi favorita: la pintura al óleo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VOLUNTARIADO ===================== -->
+    <section class="section" id="voluntariado">
+      <div class="container">
+        <h2 class="section__title reveal">Voluntariado</h2>
+        <div class="awards">
+          <article class="award reveal">
+            <span class="award__date">Noviembre 2023</span>
+            <h3>Reciclaje de papel para Los Pipitos</h3>
+            <p>Recolecté más de 1,500 libras de papel, triplicando la meta de 500, e involucré a mi familia, amigos y vecinos. Lo donado apoya a niños con necesidades especiales.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">Mayo 2023</span>
+            <h3>Bailando por una causa</h3>
+            <p>Show de talentos benéfico a favor de «Rescatando Huellas», que rescata y alimenta animales sin hogar. Segundo lugar y casi $300 recaudados.</p>
+          </article>
+          <article class="award reveal">
+            <span class="award__date">2024 — Actualidad</span>
+            <h3>Grupo misionero · La Salle</h3>
+            <p>Miembro activa y comprometida de un grupo misionero que lleva la palabra de Jesucristo por toda Nicaragua.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERÍA ===================== -->
+    <section class="section section--alt" id="galeria">
+      <div class="container">
+        <h2 class="section__title reveal">Galería</h2>
+        <!-- ✏️ EDITA: para añadir una foto, guárdala en la carpeta img y copia una línea <figure> -->
+        <div class="gallery">
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aceivida-poster.jpg"><img src="img/aceivida-poster.jpg" alt="Aceivida en el XXXIII CLEIN, Cuenca, Ecuador (2025)" loading="lazy"></button><figcaption>Aceivida en el XXXIII CLEIN, Cuenca, Ecuador (2025)</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aceivida-premio.jpg"><img src="img/aceivida-premio.jpg" alt="Recibiendo el primer lugar de e-pósters en CLEIN 2025" loading="lazy"></button><figcaption>Recibiendo el primer lugar de e-pósters en CLEIN 2025</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aceivida-clein.jpg"><img src="img/aceivida-clein.jpg" alt="Delegación de la UAM en CLEIN 2025" loading="lazy"></button><figcaption>Delegación de la UAM en CLEIN 2025</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aceivida-seminario.jpg"><img src="img/aceivida-seminario.jpg" alt="Reconocimiento en el Seminario de Resultados de Investigación UAM 2026" loading="lazy"></button><figcaption>Reconocimiento en el Seminario de Resultados de Investigación UAM 2026</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aceivida-uam-publicacion.jpg"><img src="img/aceivida-uam-publicacion.jpg" alt="Publicación de la UAM sobre el Seminario de Investigación 2026" loading="lazy"></button><figcaption>Publicación de la UAM sobre el Seminario de Investigación 2026</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/rally-equipo.jpg"><img src="img/rally-equipo.jpg" alt="Rally Latinoamericano de Innovación 2026, sede UAM" loading="lazy"></button><figcaption>Rally Latinoamericano de Innovación 2026, sede UAM</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/rally-resultados.jpg"><img src="img/rally-resultados.jpg" alt="Resultados: 2.º lugar del equipo OUTSTRIP" loading="lazy"></button><figcaption>Resultados: 2.º lugar del equipo OUTSTRIP</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/rally-certificado.jpg"><img src="img/rally-certificado.jpg" alt="Reconocimiento de la UAM por el Rally de Innovación 2026" loading="lazy"></button><figcaption>Reconocimiento de la UAM por el Rally de Innovación 2026</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aspire-certificado.jpg"><img src="img/aspire-certificado.jpg" alt="Certificado del Aspire Leaders Program 2026" loading="lazy"></button><figcaption>Certificado del Aspire Leaders Program 2026</figcaption></figure>
+          <figure class="gallery__item reveal"><button type="button" data-full="img/aspire-carta.jpg"><img src="img/aspire-carta.jpg" alt="Carta de reconocimiento del Aspire Institute" loading="lazy"></button><figcaption>Carta de reconocimiento del Aspire Institute</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox__close" aria-label="Cerrar">×</button>
+      <img alt="">
+      <p class="lightbox__cap"></p>
+    </div>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section class="section section--dark" id="habilidades">
+      <div class="container">
+        <h2 class="section__title reveal">Habilidades</h2>
+        <div class="skills">
+          <div class="skill-card reveal">
+            <h3>Personales</h3>
+            <ul class="tags">
+              <li>Liderazgo</li><li>Comunicación</li><li>Trabajo en equipo</li><li>Creatividad</li>
+              <li>Responsabilidad</li><li>Compromiso</li><li>Adaptabilidad y flexibilidad</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Profesionales</h3>
+            <ul class="tags">
+              <li>Organización y planificación</li><li>Resolución de problemas</li><li>Innovación y pensamiento creativo</li><li>Formulación de propuestas innovadoras</li><li>Pensamiento abstracto</li><li>Organización de eventos</li><li>Oratoria</li><li>Investigación</li><li>Divulgación científica</li><li>Agentes de IA</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Idiomas y arte</h3>
+            <ul class="tags">
+              <li>Español (nativo)</li><li>Inglés (programa intensivo Keiser)</li><li>Astronomía</li><li>Pintura al óleo</li><li>Dibujo en grafito</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="section" id="contacto">
+      <div class="container contact reveal">
+        <h2 class="section__title">¿Hablamos?</h2>
+        <p class="contact__lead">Estoy abierta a pasantías, proyectos y oportunidades en ingeniería industrial. Escríbeme y te respondo pronto.</p>
+        <a class="btn btn--big" href="mailto:sperez111207@gmail.com">sperez111207@gmail.com</a>
+        <ul class="socials">
+          <li><a href="https://wa.me/50584444599" target="_blank" rel="noopener">WhatsApp: (505) 8444-4599</a></li>
+          <!-- ✏️ EDITA: añade tu LinkedIn si tienes, por ejemplo:
+          <li><a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn</a></li> -->
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Samantha Paola Pérez Estrada · Managua, Nicaragua</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
